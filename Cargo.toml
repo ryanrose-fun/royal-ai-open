@@ -1,0 +1,9 @@
+[package]
+name = "royal-ai"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Local AI evidence checking and synthetic workflow evaluation"
+[dependencies]
+serde_json = "1"
+chrono = "0.4"

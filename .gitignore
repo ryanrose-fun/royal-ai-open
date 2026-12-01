@@ -1,0 +1,8 @@
+target/
+__pycache__/
+.venv/
+.env*
+royal-results/
+*.jsonl
+*.pem
+*.key

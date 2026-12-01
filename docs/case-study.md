@@ -35,3 +35,5 @@ I also separated job intake from model availability. A local synthetic test subm
 ## What I would measure next
 
 I would freeze the prompt and grader, run unseen families, and publish answer accuracy, citation accuracy and format compliance by family. For drawings I would score tag, location, fitting and appropriate abstention separately. For a full review I would measure elapsed time to an accepted report and the number of material corrections it took to get there. Those tests connect an engineering change to the work a reviewer actually has to do.
+
+[Try six practical workflows with sample records and commands.](use-cases.md)

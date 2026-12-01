@@ -1,0 +1,2 @@
+Only a signed extension changes the deadline from day 20.
+The extension is proposed and remains unsigned.

@@ -4,6 +4,19 @@ Royal is a local evidence assistant built around a Rust command-line application
 
 I built Royal to investigate a practical question: when someone asks an AI to review a pack of evidence, how can the reviewer tell which parts of the answer they can act on? The most informative results came from examining wrong answers, including a test that initially scored every response as a failure. [Read the engineering case study](docs/case-study.md).
 
+## What can I use Royal for?
+
+| If you need to… | Try this example |
+|---|---|
+| Decide whether an unsigned change moves a tender deadline | [Check the governing date against the signed-change rule](docs/use-cases.md#1-check-a-tender-deadline) |
+| Calculate an approved reimbursement, or explain why it is still unknown | [Compare two files under the same spending policy](docs/use-cases.md#2-review-a-reimbursement) |
+| Check a figure before it goes in a management report | [Distinguish workshop attendance from unique attendees](docs/use-cases.md#3-check-a-management-report) |
+| Answer a developer's question from the implementation | [Find the exact return value and source lines](docs/use-cases.md#4-answer-from-code) |
+| Inspect a small opening reference in a PDF | [Follow a drawing callout and check the saved crop](docs/use-cases.md#5-inspect-a-drawing-callout) |
+| Evaluate a local model before changing a workflow | [Score the answer, the quotation and the response format separately](docs/use-cases.md#6-evaluate-an-evidence-assistant) |
+
+The [worked examples](docs/use-cases.md) include inputs, commands, expected results and guidance for reviewing the output.
+
 ## Try it in a minute
 
 Install a current stable Rust toolchain with Cargo. The supplied example uses a deterministic code path and runs without a GPU or model download.

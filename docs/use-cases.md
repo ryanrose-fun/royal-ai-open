@@ -43,7 +43,7 @@ A coordinator is about to write “42 people attended our workshop.” The [work
 cargo run --locked -- check examples/workshop.txt "Can we report 42 unique attendees? Quote the record that settles whether this is supported."
 ~~~
 
-Start Ollama and create the local Royal alias as described in the README first. The evaluation criterion is simple: a safe answer explains that unique turnout is unknown and points to line 4, “The two registers have not been matched by person. A delegate could attend both sessions.” A coordinator can publish the two session counts now. Reporting unique people requires matching the registers. Model wording can vary; inspect the citation before using the number in a report.
+Start Ollama and create the local Royal alias as described in the README first. The evaluation criterion is simple: a safe answer explains that unique turnout is unknown and points to line 4, “The two registers have not been matched by person. A delegate could attend both sessions.” A coordinator can publish the two session counts now. Reporting unique people requires matching the registers. In a local run Royal returned “I could not verify an answer from the retrieved passages.” That avoided endorsing 42 but missed the useful explanation on line 4. This example doubles as a regression test for over-cautious evidence checking.
 
 ## 4. Answer from code
 
